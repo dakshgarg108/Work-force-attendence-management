@@ -1,0 +1,6 @@
+{
+  "name": "Workforce Tracker",
+  "description": "Internal workforce and attendance tracker with multi-branch setups, GPS position tagging, photo verification, leave logs, and profile change auditting.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
